@@ -1,0 +1,14 @@
+{
+  "name": "vvsu-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright test project (Page Object) for a university website - practical tasks of topic 5",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0"
+  }
+}
